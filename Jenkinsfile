@@ -34,3 +34,10 @@ pipeline {
         }
     }
 }
+
+@Library('nexus-shared') _ 
+
+nexusPipeline(
+    appName: 'NEXUS',
+    appVersion: '1.0.0'
+)
